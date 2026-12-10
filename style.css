@@ -1,0 +1,43 @@
+.my-box {
+  background-color: lightblue; /* Box fill color */
+  color: darkblue;             /* Text color */
+  border: 2px solid navy;      /* Box outline */
+  width: 250px;                /* Box width */
+  padding: 15px;               /* Space inside the box */
+  border-radius: 8px;          /* Rounded corners (optional) */
+}
+.my-box2 {
+  background-color: lightpink; /* Box fill color */
+  color: brown;             /* Text color */
+  border: 2px solid ;      /* Box outline */
+  width: 250px;                /* Box width */
+  padding: 15px;               /* Space inside the box */
+  border-radius: 8px;          /* Rounded corners (optional) */
+}
+.my-box3 {
+  background-color: greenyellow; /* Box fill color */
+  color: black;             /* Text color */
+  border: 2px solid ;      /* Box outline */
+  width: 250px;                /* Box width */
+  padding: 15px;               /* Space inside the box */
+  border-radius: 8px;          /* Rounded corners (optional) */
+}
+.my-box4 {
+  background-color: mintcream;
+  color: black;
+  border: 2px solid;
+  width: 250px;
+  padding: 15px;
+  border-radius: 8px;
+}
+body {
+  
+}
+
+.my-work {
+  
+}
+
+.work-card {
+  
+}
